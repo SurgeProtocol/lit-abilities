@@ -1,6 +1,6 @@
 {
   "name": "@maxosllc/vincent-ability-erc7540-admin-actions",
-  "version": "0.0.5",
+  "version": "0.0.6",
   "description": "A Vincent ability for ERC-7540 vault administrative actions created with @lit-protocol/vincent-scaffold-sdk",
   "main": "dist/src/index.js",
   "module": "dist/src/index.js",
